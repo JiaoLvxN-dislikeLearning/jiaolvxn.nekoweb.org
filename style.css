@@ -1,0 +1,101 @@
+body,
+h3,
+h4,
+h6{
+    margin:4px
+}
+a{
+    color:#87ceeb;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline
+}
+body nav{
+    display: flex;
+    margin:0;
+    height:35px;
+    gap:10px
+}
+body nav a {
+    height:100%;
+    font-size:17px;
+    text-align: center;
+    text-decoration: none
+}
+.emoji{
+    display: flex;
+    flex-direction: row;
+    text-align:center;
+    justify-content: center;
+    width:90px;
+    height:fit-content;
+    font-size: 15px;
+    font-weight: 900;
+}
+.emoji p{
+    position: absolute;
+    margin:0;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    animation: r 8s ease-in-out infinite;
+}
+@keyframes r {
+    0% { opacity: 0; }
+    0.1% { opacity: 1; }
+    25.1% { opacity: 1; }
+    25.2% { opacity: 0; }
+    100% { opacity: 0; }
+}
+.emoji p:nth-child(1) { animation-delay: -6s; }
+.emoji p:nth-child(2) { animation-delay: -4s; }
+.emoji p:nth-child(3) { animation-delay: -2s; }
+.emoji p:nth-child(4) { animation-delay: 0s; }
+.paragraph a,
+.paragraph{
+    font-size: 12px;
+}
+.paragraph::before{
+    content: "#";
+}
+.paragraph::before{
+    margin: 0 2px;
+}
+.moment div{
+    padding:2px 6px;
+    border: 2px solid #87ceeb;
+    margin: 2px;
+}
+.moment div h6{
+    font-weight: 400;
+    font-size:12px
+}
+.moment div h4{
+    font-weight: 700;
+    font-size:18px;
+    color: #000;
+    margin:0;
+}
+.moment div h4 img{
+    max-width:500px;
+    max-height:600px;
+    height:auto;
+}
+.friends div a{
+    display:flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    margin: 0;
+    height:fit-content;
+}
+.friends div{
+    padding:2px 6px;
+    border: 2px solid #87ceeb;
+    margin: 2px;
+    font-weight: 600;
+}
+body h6{
+    font-weight: 400;
+    font-size:10px;
+}
